@@ -7,7 +7,7 @@ Funciones:
 Cómo ejecutar:
 Tener Python instalado,
 Abrir la terminal en la carpeta del proyecto,
-Ejecutar python trabajouna.py,
+Ejecutar python trabajouna.py.
 Indispensable:
 El archivo CSV debe estar en la misma carpeta que el script
 El programa maneja errores en datos incompletos o mal formateados
